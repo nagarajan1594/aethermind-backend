@@ -1,0 +1,160 @@
+{
+  "regulations": [
+    {
+      "id": "GDPR_2016",
+      "name": "General Data Protection Regulation",
+      "jurisdiction": "European Union",
+      "category": "privacy",
+      "riskLevel": "high",
+      "enacted": "2016-04-27",
+      "enforcement": "2018-05-25",
+      "penalties": {
+        "maximum": "€20 million or 4% of global annual turnover (whichever is higher)",
+        "authority": "Data Protection Authorities (DPAs) in each EU member state",
+        "notes": "Higher penalties (€20M/4%) for core principle violations; lower tier (€10M/2%) for procedural breaches"
+      },
+      "executiveSummary": "The GDPR is the world's strictest privacy and data protection law. It imposes obligations on organizations handling EU residents' personal data and grants extensive rights to individuals. For AI systems, it requires lawful basis for processing, transparency in automated decisions, and data protection by design.",
+      "keyRequirements": [
+        "Establish lawful basis for all data processing (Article 6)",
+        "Conduct Data Protection Impact Assessment (DPIA) for high-risk AI processing (Article 35)",
+        "Appoint Data Protection Officer (DPO) for large-scale sensitive data processing (Article 37)",
+        "Enable data subject rights: access, rectification, erasure, portability (Articles 15-20)",
+        "Provide explanation for automated decisions affecting individuals (Article 22)",
+        "Implement 72-hour data breach notification to supervisory authority (Article 33)",
+        "Apply privacy by design and by default in AI development (Article 25)",
+        "Maintain detailed records of all processing activities (Article 30)"
+      ],
+      "applicableUseCases": ["credit_scoring", "loan_approval", "hiring", "medical_diagnosis", "customer_service", "recommendation_engine", "fraud_detection"],
+      "applicableDataTypes": ["Personal Data", "Financial Data", "Health Data", "Biometric Data", "Location Data"]
+    },
+    {
+      "id": "AI_ACT_2024",
+      "name": "EU Artificial Intelligence Act",
+      "jurisdiction": "European Union",
+      "category": "ai_specific",
+      "riskLevel": "high",
+      "enacted": "2024-05-21",
+      "enforcement": "2026-08-02",
+      "penalties": {
+        "maximum": "€35 million or 7% of global turnover for prohibited AI; €15 million or 3% for high-risk violations",
+        "authority": "EU AI Office and National Competent Authorities",
+        "notes": "Penalties scale based on violation severity and company size; SMEs receive reduced fines"
+      },
+      "executiveSummary": "The AI Act is the world's first comprehensive AI regulation. It uses a risk-based approach, prohibiting certain AI uses (e.g., social scoring), heavily regulating high-risk AI (e.g., hiring, credit decisions), and requiring transparency for general-purpose AI. C-suite leaders must understand their AI systems' risk classification to ensure compliance.",
+      "keyRequirements": [
+        "Classify AI systems by risk level (unacceptable, high, limited, minimal)",
+        "Prohibit unacceptable-risk AI: social scoring, manipulation, real-time biometrics",
+        "Conduct conformity assessment before deploying high-risk AI (Article 43)",
+        "Implement risk management system throughout AI lifecycle (Article 9)",
+        "Ensure training data quality, representativeness, and bias-free nature (Article 10)",
+        "Maintain technical documentation: architecture, training data, performance (Article 11)",
+        "Enable automatic event logging and record-keeping (Article 12)",
+        "Design for human oversight - humans must be able to override AI (Article 14)",
+        "Register high-risk AI systems in EU database (Article 71)"
+      ],
+      "applicableUseCases": ["credit_scoring", "loan_approval", "hiring", "medical_diagnosis", "student_assessment", "law_enforcement"],
+      "applicableDataTypes": ["Personal Data", "Biometric Data", "Health Data", "Employment Data"]
+    },
+    {
+      "id": "DPDPA_2023",
+      "name": "Digital Personal Data Protection Act 2023",
+      "jurisdiction": "India",
+      "category": "privacy",
+      "riskLevel": "high",
+      "enacted": "2023-08-11",
+      "enforcement": "2024-08-11",
+      "penalties": {
+        "maximum": "₹250 crores (approx. $30 million) per violation",
+        "authority": "Data Protection Board of India",
+        "notes": "Penalties apply per violation; repeat offenses face escalating fines"
+      },
+      "executiveSummary": "India's DPDPA establishes a consent-based framework for personal data processing. It emphasizes data principal rights and imposes strict obligations on data fiduciaries. For AI deployments in India, companies must obtain explicit consent, enable data deletion, and appoint compliance officers.",
+      "keyRequirements": [
+        "Obtain explicit, informed consent before data processing (Section 6)",
+        "Limit data collection to specified purposes (Section 4)",
+        "Enable data principal rights: access, correction, erasure, grievance (Sections 11-14)",
+        "Notify Data Protection Board of breaches within specified timeframe (Section 8)",
+        "Appoint Data Protection Officer for significant data fiduciaries (Section 30)",
+        "Restrict cross-border transfers to approved countries (Section 16)",
+        "Implement data retention limits - delete when purpose fulfilled (Section 8)"
+      ],
+      "applicableUseCases": ["credit_scoring", "loan_approval", "hiring", "medical_diagnosis", "customer_service", "recommendation_engine"],
+      "applicableDataTypes": ["Personal Data", "Financial Data", "Health Data", "Biometric Data"]
+    },
+    {
+      "id": "CCPA_2018",
+      "name": "California Consumer Privacy Act",
+      "jurisdiction": "California",
+      "category": "privacy",
+      "riskLevel": "medium",
+      "enacted": "2018-06-28",
+      "enforcement": "2020-01-01",
+      "penalties": {
+        "maximum": "$7,500 per intentional violation; $2,500 per unintentional violation",
+        "authority": "California Attorney General",
+        "notes": "Private right of action allows consumers to sue for data breaches ($100-$750 per incident)"
+      },
+      "executiveSummary": "CCPA grants California residents extensive rights over their personal information, including the right to know what data is collected, the right to delete data, and the right to opt-out of data sales. For AI companies, this means transparency in data usage and enabling consumer rights.",
+      "keyRequirements": [
+        "Provide clear notice at collection about data uses (Section 1798.100)",
+        "Enable consumer rights: access (know), deletion, opt-out of sale",
+        "Implement 'Do Not Sell My Personal Information' mechanism (Section 1798.120)",
+        "Enhanced protections for minors under 16 - opt-in required (Section 1798.120)",
+        "Update privacy policy with CCPA-specific disclosures"
+      ],
+      "applicableUseCases": ["recommendation_engine", "personalized_marketing", "customer_service", "behavioral_analytics"],
+      "applicableDataTypes": ["Personal Data", "Behavioral Data", "Location Data"]
+    },
+    {
+      "id": "PIPEDA_2000",
+      "name": "Personal Information Protection and Electronic Documents Act",
+      "jurisdiction": "Canada",
+      "category": "privacy",
+      "riskLevel": "medium",
+      "enacted": "2000-04-13",
+      "enforcement": "2001-01-01",
+      "penalties": {
+        "maximum": "CAD $100,000 per violation",
+        "authority": "Office of the Privacy Commissioner of Canada",
+        "notes": "Commissioner can recommend Federal Court proceedings for serious violations"
+      },
+      "executiveSummary": "PIPEDA governs private sector collection, use, and disclosure of personal information in Canada. It emphasizes obtaining meaningful consent and limiting data collection. AI systems must ensure transparency and provide individuals access to their data.",
+      "keyRequirements": [
+        "Obtain meaningful, informed consent for data collection and use (Principle 3)",
+        "Limit collection to identified purposes (Principle 4)",
+        "Implement 72-hour breach notification for significant breaches",
+        "Provide individuals access to their personal information (Principle 9)",
+        "Implement safeguards appropriate to data sensitivity (Principle 7)",
+        "Ensure accountability through designated privacy officer (Principle 1)"
+      ],
+      "applicableUseCases": ["credit_scoring", "loan_approval", "customer_service", "recommendation_engine", "fraud_detection"],
+      "applicableDataTypes": ["Personal Data", "Financial Data", "Health Data"]
+    },
+    {
+      "id": "AIDA_2024",
+      "name": "Artificial Intelligence and Data Act",
+      "jurisdiction": "Canada",
+      "category": "ai_specific",
+      "riskLevel": "high",
+      "enacted": "2024-06-20",
+      "enforcement": "2025-06-20",
+      "penalties": {
+        "maximum": "CAD $25 million or 5% of global gross revenue (whichever is higher)",
+        "authority": "AI and Data Commissioner",
+        "notes": "Criminal penalties up to 5 years imprisonment for severe violations causing harm"
+      },
+      "executiveSummary": "AIDA regulates high-impact AI systems in Canada, requiring impact assessments, bias mitigation, and explainability. It empowers a new AI Commissioner to oversee compliance. C-suite leaders must assess whether their AI qualifies as 'high-impact' and implement appropriate safeguards.",
+      "keyRequirements": [
+        "Conduct Algorithmic Impact Assessment for high-impact AI (Section 9)",
+        "Establish measures to identify and mitigate bias and discrimination (Section 10)",
+        "Maintain comprehensive records of AI development and deployment (Section 11)",
+        "Provide meaningful explanations of AI decisions to affected individuals (Section 12)",
+        "Ensure human intervention capability for significant decisions (Section 13)",
+        "Publish plain-language description of high-impact AI systems (Section 15)",
+        "Report serious harm incidents to AI Commissioner (Section 18)"
+      ],
+      "applicableUseCases": ["credit_scoring", "loan_approval", "hiring", "medical_diagnosis", "student_assessment"],
+      "applicableDataTypes": ["Personal Data", "Financial Data", "Health Data", "Employment Data", "Biometric Data"]
+    }
+  ]
+}
